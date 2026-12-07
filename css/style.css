@@ -1,0 +1,522 @@
+body {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  
+}
+.page1 {
+  height: 120vh;
+  width: 100%;
+}
+.navbar {
+  height: 12%;
+  width: 100%;
+  display: flex;
+}
+.logo {
+  height: 100%;
+  width: 30%;
+  background-color: white;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.logo img {
+  height: 80%;
+  width: 40%;
+}
+
+.menu {
+  height: 100%;
+  width: 40%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: 100;
+}
+.menu h1 {
+  font-size: 20px;
+  font-weight: 100;
+}
+.menu h2 {
+  font-size: 20px;
+  font-weight: 100;
+  margin: 40px;
+}
+.menu h3 {
+  font-size: 20px;
+  font-weight: 100;
+}
+.login {
+  height: 100%;
+  width: 30%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.login button {
+  height: 70%;
+  width: 40%;
+  border-color: orangered;
+  color: orangered;
+  border-radius: 30px;
+}
+.rating {
+  height: 44%;
+  width: 100%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+}
+.rating h1 {
+  font-size: 50px;
+}
+.rating p {
+  font-size: 20px;
+  text-align: center;
+}
+.rating button {
+  height: 14%;
+  width: 20%;
+  border-radius: 40px;
+  border: none;
+  color: white;
+  background-color: orangered;
+  font-weight: 700;
+}
+.rating h2 {
+  font-weight: 100;
+  font-size: 12px;
+}
+.clips {
+  height: 40%;
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  justify-content: space-between;
+}
+.clip1 {
+  height: 100%;
+  width: 30%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+.clip2 {
+  height: 100%;
+  width: 40%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+.clip3 {
+  height: 100%;
+  width: 30%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+.clip1 img {
+  height: 50%;
+  width: 50%;
+  border-radius: 20px;
+}
+.clip2 video {
+  height: 300px;
+  width: 50%;
+  border-radius: 20px;
+}
+.clip3 img {
+  height: 50%;
+  width: 50%;
+  border-radius: 20px;
+}
+
+.text{
+    height: 4%;
+    width: 100%;
+    display: flex;
+    justify-content: space-evenly;
+}
+.page2{
+    height: 100vh;
+    width:  100%;
+
+
+    
+    
+}
+.recipeimg{
+    height: 70%;
+    width: 100%;
+    display: flex;
+    justify-content:space-between;
+    
+    
+    
+}
+
+
+.page2 h1{
+    font-weight: 800;
+
+}
+.food1{
+    height: 100%;
+    width: 33%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    background-color: bisque;
+    border-radius: 20px;
+    
+    
+}
+
+.food1 img{
+    height: 60%;
+    width: 80%;
+    border-radius:20px;
+    
+}
+.food2{
+    height: 100%;
+    width: 33%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    background-color: bisque;
+    border-radius: 20px;
+    
+}
+
+.food2 img{
+    height: 60%;
+    width: 80%;
+    border-radius: 20px;
+}
+.food3{
+    height: 100%;
+    width: 33%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction:column;
+    background-color: bisque;
+    border-radius: 20px;
+}
+
+.food3 img{
+    height: 60%;
+    width: 80%;
+    border-radius: 20px;
+    
+}
+.food1 p{
+    margin-top: -20px;
+}
+.food2 p{
+    margin-top: -20px;
+
+}
+.food3 p{
+    margin-top: -20px;
+}
+.lastbutton{
+    justify-content: center;
+    align-items: center;
+    display: flex;
+
+
+}
+.lastbutton button{
+    height: 80px;
+    width: 330px;
+    background-color: orangered;
+    color: white;
+    border-radius: 35px;
+    border: none;
+    margin-top: 8px;
+}
+.maroon{
+    height: 100vh;
+    width: 100%;
+    background-color: brown ;
+    display: flex;
+}
+.words{
+    height: 100%;
+    width: 50%;
+    color: white;
+    margin: 50px;
+}
+.maroonimg{
+    height: 100%;
+    width: 50%;
+    
+}
+.maroonimg img{
+    height: 70%;
+    width: 80%;
+    border-radius: 20px;
+    margin-top: 30px;
+}
+.words h1{
+    font-size: 40px;
+    font-weight: bolder;
+    
+}
+.words button{
+    height: 10%;
+    width:50%;
+    background-color: white;
+    border-radius: 20px;
+    border: none;
+    margin-top: 20px;
+}
+.steps{
+    height: 100vh;
+    width: 100%;
+    display: flex;
+}
+.steps3{
+    height: 100%;
+    width: 60%;
+    margin: 40px;
+}
+
+
+
+.stepimg{
+    height: 100%;
+    width: 40%;
+     align-items: center;
+     justify-content: space-between;
+     display: flex;
+
+}
+.stepimg img{
+    height: 90%;
+    width: 70%;
+    margin: 20px;
+    
+}
+.steps3 button{ height: 10%;
+    width:30%;
+    background-color: white;
+    border-radius: 20px;
+    border-color: orangered;
+    margin-top: 20px;
+
+}
+    .page5{
+    height: 100vh;
+    width: 100%;
+    background-color: pink;
+    /* margin-top: 40px; */
+    /* margin: 30px; */
+}
+
+.iran1{
+    height: 20%;
+    width: 100%;
+}
+
+
+.boxkubwa{
+    height: 80%;
+    width: 100%;
+    display: flex;
+    justify-content: space-evenly;
+}
+.box{
+    height: 100%;
+    width: 30%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+   flex-direction: column;
+   background-color: #ffbaba;
+       border-radius: 20px 20px 0 0;
+
+
+}
+.box img{
+    height: 70%;
+    width: 100%;
+    border-radius: 20px 20px 0 0;
+    
+
+}
+.box p{
+   
+
+
+}
+
+
+.houthi{
+    height: 100%;
+    width:30% ;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    background-color: #ffbaba;
+    border-radius: 0 0 20px 20px;
+
+    
+}
+.houthi p{
+   
+   
+ 
+    
+}
+
+.yemen{
+    background-color: brown;
+    height: 70%;
+    width: 100%;
+        border-radius: 20px 20px 0 0;
+
+}
+
+.alqaida{
+    height: 100%;
+    width:30% ;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    background-color: #ffbaba;
+    border-radius: 20px 20px 0 0;
+
+    
+}
+
+.iran{
+    background-color: brown;
+    height: 70%;
+    width: 100%;
+     border-radius: 20px 20px 0 0;
+  
+}
+.page6{
+  height: 100vh;
+  width: 100%;
+  background-color: #ffbaba;
+  align-items: center;
+  justify-content: center;
+  margin-top:-30px;
+
+  .container1{
+    align-items: center;
+    justify-content: center;
+    display: flex;
+    flex-direction: column;
+  }
+
+}
+.container2{
+  display: flex;
+  justify-content: space-between;
+  justify-content: space-around;
+  
+}
+.left{
+  height: 100%;
+  width: 30%;
+  border: none;
+  border-radius: 20px;
+  background-color: white;
+
+}
+.left img{
+  height: 8%;
+  width: 12%;
+  margin-left: 10px;
+  
+}
+
+.centre{
+  height: 100%;
+  width: 30%;
+ border: none;
+ border-radius: 20px;border-radius: 20px;
+ background-color: white;
+
+}
+.centre img{
+  height: 8%;
+  width: 12%;
+}
+
+
+
+.right{
+  height: 100%;
+  width: 30%;
+ border: none;
+ border-radius: 20px;
+ background-color: white;
+}
+.right img{
+  height: 8%;
+  width: 12%;
+}
+.page8{
+  height: 100vh;
+  width: 100%;
+  
+}
+.questionshead{
+  align-items: center;
+  display: flex;
+  justify-content: center;
+  flex-direction: column;
+
+}
+.questionsheadbutton_button{
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+  height: 50%;
+  width: 40%;
+
+}
+.maswali{ height: 100vh;
+  width: 100%;
+  background-color: #976b6b;
+  
+
+}
+  .faq-list {
+  max-width: 900px;
+  margin: 0 auto;
+}
+
+.faq-item {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 22px 8px;
+  border-bottom: 1px solid #e2e4e8; /* The horizontal line */
+}
+
+/* Optional: remove the line under the very last FAQ item */
+.faq-item:last-child {
+  border-bottom: none;
+}
+
+.faq-footer {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 32px 8px;
+  border-top: 1px solid #e2e4e8; /* Optional line above "Got more questions?" */
+}
